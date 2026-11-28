@@ -5,6 +5,7 @@ Skeem changelog
 
 in progress
 ===========
+- Updated to fastparquet 2026.11.0
 
 2026-11-22 v0.2.0
 =================
